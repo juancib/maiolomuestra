@@ -65,6 +65,41 @@
 /*--------------------------------------------------------------
 # General Styling & Shared Classes
 --------------------------------------------------------------*/
+/*inicio de correcciones 20/10/2025 16.30hs*/
+html, body {
+  overflow-x: hidden;
+}
+.header .container-fluid {
+  padding-left: 15px;
+  padding-right: 15px;
+  box-sizing: border-box;
+}
+
+.header .btn-getstarted {
+  margin-left: 15px; /* Reducido para móviles */
+}
+
+@media (max-width: 446px) {
+  .header .logo img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  .header .btn-getstarted {
+    font-size: 13px;
+    padding: 6px 12px;
+    margin-left: 10px;
+  }
+
+  .navmenu ul {
+    left: 0;
+    right: 0;
+    width: 100%;
+    box-sizing: border-box;
+  }
+}
+/*fin de correcciones 20/10/2025 16.30hs*/
+
 body {
   color: var(--default-color);
   background-color: var(--background-color);
